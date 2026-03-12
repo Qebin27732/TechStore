@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+ 
+  <header class="topbar">
+    <div class="logo">TechStore 🛒</div>
+  </header>
+ 
+  <section id="inicio" class="pantalla activa">
+    <div class="contenido inicio-contenido">
+      <div class="texto-inicio">
+        <h1>Bienvenido a TechStore</h1>
+        <p>Tu tienda de tecnología favorita</p>
+ 
+        <button class="btn" onclick="mostrarPantalla('productos')">VER PRODUCTOS</button>
+        <button class="btn secundario" onclick="mostrarPantalla('contacto')">CONTACTO</button>
+      </div>
+ 
+      <div class="imagen-inicio">
+        <img src="https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?q=80&w=900&auto=format&fit=crop" alt="Teclado gamer">
+      </div>
+    </div>
+  </section>
+ 
+  <section id="productos" class="pantalla">
+    <div class="contenido">
+      <div class="titulo-fila">
+        <h2>Nuestros Productos</h2>
+        <button class="mini-btn" onclick="mostrarPantalla('oferta')">ACCEDA A UNA OFERTA</button>
+      </div>
+ 
+      <div class="grid-productos">
+        <div class="producto" onclick="irAOferta('Webcam', 'Bs 180', 'Webcam HD ideal para videollamadas y clases en línea.')">
+          <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=500&auto=format&fit=crop" alt="Webcam">
+          <p>WEBCAM</p>
+        </div>
+ 
+        <div class="producto" onclick="irAOferta('TV Smart', 'Bs 2200', 'Televisor Smart con excelente calidad de imagen.')">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?q=80&w=500&auto=format&fit=crop" alt="TV Smart">
+          <p>TV SMART</p>
+        </div>
+ 
+        <div class="producto" onclick="irAOferta('Audífonos', 'Bs 350', 'Audífonos con gran sonido y diseño moderno.')">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=500&auto=format&fit=crop" alt="Audífonos">
+          <p>AUDÍFONOS</p>
+        </div>
+ 
+        <div class="producto" onclick="irAOferta('Monitor', 'Bs 950', 'Monitor HD ideal para oficina o gaming.')">
+          <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?q=80&w=500&auto=format&fit=crop" alt="Monitor">
+          <p>MONITOR</p>
+        </div>
+ 
+        <div class="producto" onclick="irAOferta('Mouse', 'Bs 120', 'Mouse ergonómico y preciso para uso diario.')">
+          <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?q=80&w=500&auto=format&fit=crop" alt="Mouse">
+          <p>MOUSE</p>
+        </div>
+ 
+        <div class="producto" onclick="irAOferta('Teclado', 'Bs 280', 'Teclado mecánico con iluminación RGB.')">
+          <img src="https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?q=80&w=500&auto=format&fit=crop" alt="Teclado">
+          <p>TECLADO</p>
+        </div>
+      </div>
+ 
+      <button class="btn volver" onclick="mostrarPantalla('inicio')">VOLVER AL INICIO</button>
+    </div>
+  </section>
+ 
+  <section id="oferta" class="pantalla">
+    <div class="contenido oferta-contenido">
+      <div class="oferta-titulo">
+        <h2>¡NUESTRA OFERTA!</h2>
+      </div>
+ 
+      <div class="oferta-caja">
+        <div class="oferta-imagen">
+          <img id="ofertaImagen" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=700&auto=format&fit=crop" alt="Producto en oferta">
+        </div>
+ 
+        <div class="oferta-info">
+          <h3 id="ofertaNombre">Audífonos Gamer</h3>
+          <h4 id="ofertaPrecio">Bs 350</h4>
+          <p id="ofertaDescripcion">
+            Audífonos de estudio para sentir los sonidos y una definición exacta de los desniveles de tu música y relajarte mientras los usas.
+          </p>
+ 
+          <button class="btn" onclick="mostrarPantalla('productos')">PESTAÑA ANTERIOR</button>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="contacto" class="pantalla">
+    <div class="contenido contacto-contenido">
+      <h2>CONTACTO</h2>
+ 
+      <div class="contacto-grid">
+        <div class="formulario">
+          <label>Nombre</label>
+          <input type="text" placeholder="Ingrese su nombre">
+ 
+          <label>Mensaje</label>
+          <textarea placeholder="Escriba su mensaje"></textarea>
+        </div>
+ 
+        <div class="info-contacto">
+          <h3>También puedes contactarnos</h3>
+          <p><strong>Teléfono:</strong> 754050000</p>
+          <p><strong>Correo:</strong> TechStore.edu</p>
+          <p><strong>Ubicación:</strong> Calle Perú y Libertador</p>
+        </div>
+      </div>
+ 
+      <button class="btn volver" onclick="mostrarPantalla('inicio')">VOLVER AL INICIO</button>
+    </div>
+  </section>
+ 
+  <script src="js.js/js.js"></script>
+</body>
+</html>
